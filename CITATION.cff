@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite the associated article."
+title: "Analysis code for: Geographic range size does not predict climatic niche breadth beyond spatial chance"
+abstract: >-
+  Spatial null models and phylogenetic regressions for a global test of the
+  climatic niche-breadth / range-size relationship across 29,098 terrestrial
+  species of amphibians, birds, mammals, plants and reptiles.
+authors:
+  - family-names: Rahimi
+    given-names: Ehsan
+    orcid: "https://orcid.org/0000-0002-8401-472X"
+    affiliation: "Agricultural Research Institute, Gyeongkuk National University, Andong, Republic of Korea"
+  - family-names: Jung
+    given-names: Chuleui
+    affiliation: "Department of Plant Medicals, Gyeongkuk National University, Andong, Republic of Korea"
+keywords:
+  - macroecology
+  - niche breadth
+  - geographic range size
+  - null models
+  - spatial autocorrelation
+  - species distributions
+license: MIT
+repository-code: "https://github.com/ehsanrahimi666/BCTH"

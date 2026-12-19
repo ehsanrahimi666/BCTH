@@ -1,0 +1,16 @@
+taxon,comparison,n,pearson_r,spearman_rho
+amphibians,Euclidean variance: mean- vs median-centred,3929,0.9975238410831603,0.9993689096171156
+amphibians,Total dispersion: mean- vs median-centred,3929,0.9982582933102316,0.9988993173380203
+amphibians,Median absolute deviation: median- vs mean-centred,3929,0.96811914251057,0.973542759177122
+birds,Euclidean variance: mean- vs median-centred,9172,0.9953324794590483,0.99925954334892
+birds,Total dispersion: mean- vs median-centred,9172,0.9974442346201007,0.9987744628616531
+birds,Median absolute deviation: median- vs mean-centred,9172,0.9494598196087087,0.9675421909341921
+mammals,Euclidean variance: mean- vs median-centred,4688,0.995087537751356,0.9993342254813082
+mammals,Total dispersion: mean- vs median-centred,4688,0.9981672244104555,0.9990483278774996
+mammals,Median absolute deviation: median- vs mean-centred,4688,0.9590605860162831,0.9746961701051465
+plants,Euclidean variance: mean- vs median-centred,5057,0.9932770606435299,0.9988801427907592
+plants,Total dispersion: mean- vs median-centred,5057,0.9985704457960805,0.9992602135379518
+plants,Median absolute deviation: median- vs mean-centred,5057,0.964114058038842,0.9781024957290186
+reptiles,Euclidean variance: mean- vs median-centred,6252,0.9960428888681697,0.9993906820784821
+reptiles,Total dispersion: mean- vs median-centred,6252,0.9981477788858123,0.9990267006092213
+reptiles,Median absolute deviation: median- vs mean-centred,6252,0.9642437842052649,0.9764540771039327
